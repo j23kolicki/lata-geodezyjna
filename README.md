@@ -52,18 +52,4 @@ Symulacje i obliczenia mają charakter szkoleniowy. Przed wykorzystaniem wynikó
 - Shift i kółko myszy - zmiana odczytu o 1 cm w trybie nauki.
 - F11 - pełny ekran. Esc - powrót do okna.
 
-## Weryfikacja pobranego pliku
-
-Program nie jest podpisany cyfrowo. Sumę kontrolną pliku możesz sprawdzić w PowerShell w folderze pobierania.
-
-```powershell
-Get-FileHash .\Lata-7.2.exe -Algorithm SHA256
-```
-
-SHA-256 wersji 7.2
-
-```text
-2FCB0C4C8ABA2F397A8CC1DCDABB2C560009A0649E5870D878AE20D3AE558F48
-```
-
 Tło lunety - [Unsplash](https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05).
