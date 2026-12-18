@@ -1,8 +1,8 @@
-# Łata geodezyjna 7.1
+# Łata geodezyjna 7.2
 
 Polski symulator niwelacji do nauki odczytów z łaty geodezyjnej. Działa na komputerze z systemem Windows i .NET Framework 4.8. Nie wymaga instalacji.
 
-**[Pobierz Łatę 7.1 dla Windows](https://github.com/j23kolicki/lata-geodezyjna/releases/download/v7.1/Lata-7.1.exe)**
+**[Pobierz Łatę 7.2 dla Windows](https://github.com/j23kolicki/lata-geodezyjna/releases/download/v7.2/Lata-7.2.exe)**
 
 Plik wykonywalny znajdziesz też w sekcji [Releases](https://github.com/j23kolicki/lata-geodezyjna/releases). Archiwa ZIP i TAR.GZ generowane przez GitHub zawierają tylko instrukcję.
 
@@ -57,17 +57,13 @@ Symulacje i obliczenia mają charakter szkoleniowy. Przed wykorzystaniem wynikó
 Program nie jest podpisany cyfrowo. Sumę kontrolną pliku możesz sprawdzić w PowerShell w folderze pobierania.
 
 ```powershell
-Get-FileHash .\Lata-7.1.exe -Algorithm SHA256
+Get-FileHash .\Lata-7.2.exe -Algorithm SHA256
 ```
 
-SHA-256 wersji 7.1
+SHA-256 wersji 7.2
 
 ```text
-28606EC550510BC3F7A563BD62BF8EA9BC0CF63371B13BA6FFD1B8284A2ED47A
+2FCB0C4C8ABA2F397A8CC1DCDABB2C560009A0649E5870D878AE20D3AE558F48
 ```
 
-## Materiały
-
-Grafika podstawowej łaty pochodzi z programu Level E Staff Meter V4.0. [Zdjęcie w tle lunety](https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05) pochodzi z Unsplash.
-
-Repozytorium zawiera instrukcję i gotowe wydania programu. Kod źródłowy aplikacji nie jest publikowany.
+Tło lunety - [Unsplash](https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05).
