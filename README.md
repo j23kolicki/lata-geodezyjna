@@ -1,8 +1,8 @@
-# Łata geodezyjna 7.2
+# Łata geodezyjna 7.3
 
 Polski symulator niwelacji do nauki odczytów z łaty geodezyjnej. Działa na komputerze z systemem Windows i .NET Framework 4.8. Nie wymaga instalacji.
 
-**[Pobierz Łatę 7.2 dla Windows](https://github.com/j23kolicki/lata-geodezyjna/releases/download/v7.2/Lata-7.2.exe)**
+**[Pobierz Łatę 7.3 dla Windows](https://github.com/j23kolicki/lata-geodezyjna/releases/download/v7.3/Lata-7.3.exe)**
 
 Plik wykonywalny znajdziesz też w sekcji [Releases](https://github.com/j23kolicki/lata-geodezyjna/releases). Archiwa ZIP i TAR.GZ generowane przez GitHub zawierają tylko instrukcję.
 
@@ -26,6 +26,8 @@ Plik wykonywalny znajdziesz też w sekcji [Releases](https://github.com/j23kolic
 | Statystyki | Sprawdź skuteczność, czas odpowiedzi i błędy odczytu. |
 
 ## Ustawienia
+
+Po uruchomieniu programu widzisz łatę typu E o długości 3 m z odległości 30 m, przy powiększeniu 28x. Domyślnie włączone są drgania boczne (1/5), drgania pionowe (±1 mm), kołysanie w przód i w tył (1°) oraz instruktor. Libella znajduje się po prawej stronie lunety, poniżej poziomej nitki.
 
 W zakładce **Luneta** ustaw odległość, ostrość i orientację obrazu. Możesz włączyć drgania powietrza, pochylenie łaty oraz ruch na boki i w pionie. Przy drganiach pionowych odczytuj środek wahań.
 
